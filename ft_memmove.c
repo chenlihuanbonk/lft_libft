@@ -38,7 +38,7 @@ void	*ft_memmove(void *dst, const void *src, size_t n)
 	}
 	return (dst);
 }
-
+/*
 #include <stdio.h>
 #include <stddef.h>
 #include <string.h>
@@ -48,8 +48,8 @@ int main (void)
 	ft_memmove(&a, (char *)&a + 2, sizeof(a) - 1);
 	printf("1: %i\n", a);
     //printf("2: %s\n", (char *)memmove(a, a + 2, 5));
-
-
+	
+	
     // char c[] = "abcdefghij";
     // char d[] = "abcdefghij";
     
@@ -59,3 +59,4 @@ int main (void)
 	// (char *)ft_memmove(c, c + 5, 5),(char *)memmove(d, d + 5, 5));
     return (0);
 }
+*/

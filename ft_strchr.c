@@ -12,20 +12,20 @@
 
 #include "libft.h"
 
-char *ft_strchr(const char *s, int c)
+char	*ft_strchr(const char *s, int c)
 {
-	size_t i; //for indexing
-	i = 0;
+	size_t	i;
 
-	while (s[i])//  anything is 1 but null is 0 so only 0 can swith off this thing
+	i = 0;
+	while (s[i])
 	{
 		if (s[i] == (char) c)
-			return((char *) &s[i]);
-		 i++;
+			return ((char *) &s[i]);
+		i++;
 	}
 	if (s[i] == (char) c)
-		return((char*) &s[i]);
-	return(NULL);
+		return ((char*) &s[i]);
+	return (NULL);
 }
 /*
 #include <stdio.h>

@@ -10,11 +10,32 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-char *ft_strmapi(char const *s, char (*f)(unsigned int, char));
-{
+#include "libft.h"
 
-}
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
+{
+	char	*ptr;
+	size_t	i;
+
+	i = 0;
+	ptr = malloc(ft_strlen(s)+1);
+	if (!s)
+		return (NULL);
+	while (s[i])
+	{
+		ptr[i] = f(i, s[i]);
+		i++;
+	}
+	ptr[i] = '\0';
+	return (ptr);
+}/*
+#include <stdio.h>
 int main (void)
 {
+	char str[] = "fuckkk you";
+	char *str1;
 	
+	str1 = ft_strmapi(str, )
+	printf("%s", ft_strmapi(str, ));
 }
+*/
