@@ -28,7 +28,8 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	}
 	ptr[i] = '\0';
 	return (ptr);
-}/*
+}
+/*
 #include <stdio.h>
 int main (void)
 {

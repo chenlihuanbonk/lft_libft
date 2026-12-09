@@ -13,17 +13,18 @@
 #include <unistd.h>
 #include "libft.h"
 
-void ft_putstr_fd(char *s, int fd)
+void	ft_putstr_fd(char *s, int fd)
 {
-	int i;
+	int	i;
 
 	i = 0;
-	while(s[i])
+	while (s[i])
 		write(fd, &s[i++], 1);
-	
 }
+/*
 int main (void)
 {
-	char str[] = "fuck you";
+	char str[] = "days go by";
 	ft_putstr_fd(str, 1);
 }
+*/

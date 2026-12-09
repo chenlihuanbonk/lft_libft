@@ -13,9 +13,9 @@
 #include <unistd.h>
 #include "libft.h"
 
-void ft_putendl_fd(char *s, int fd)
+void	ft_putendl_fd(char *s, int fd)
 {
-	int i;
+	int	i;
 
 	i = 0;
 	while (s[i])
@@ -25,8 +25,10 @@ void ft_putendl_fd(char *s, int fd)
 	}
 	write(fd, "\n", 1);
 }
+/*
 int main(void)
 {
 	char str[] = "shit bro";
 	ft_putendl_fd(str, 1);
 }
+*/

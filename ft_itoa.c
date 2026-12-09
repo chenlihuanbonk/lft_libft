@@ -12,11 +12,10 @@
 
 #include "libft.h"
 
-#include <stdio.h>
-static  size_t int_len(long nbr)
+static size_t	int_len(long nbr)
 {
-	size_t counter;
-	
+	size_t	counter;
+
 	counter = 0;
 	while (nbr > 0)
 	{
@@ -26,37 +25,35 @@ static  size_t int_len(long nbr)
 	return (counter);
 }
 
-char *ft_itoa(int n)
+char	*ft_itoa(int n)
 {
-	size_t i;
-	long nbr;
-	char *ptr;
-	size_t neg;
+	size_t	i;
+	long	nbr;
+	char	*ptr;
+	size_t	neg;
 
 	neg = 0;
 	nbr = n;
-	if(nbr < 0)
+	if (nbr < 0)
 	{
 		neg = 1;
 		nbr = -nbr;
 	}
-	i = int_len(nbr);
-	ptr = malloc(i + 1 + neg);
+	i = int_len(nbr) + neg;
+	ptr = malloc(i + 1);
 	if (!ptr)
 		return (NULL);
 	if (neg)
-	{
-		i += neg;
 		ptr[0] = '-';
-	}
 	ptr[i] = '\0';
 	while (i > neg)
 	{
 		ptr[--i] = (nbr % 10) + '0';
 		nbr = nbr / 10;
 	}
-	return(ptr);
+	return (ptr);
 }
+/*
 #include <limits.h>
 int main (void)
 {
@@ -64,3 +61,4 @@ int main (void)
 	printf("%s\n", ft_itoa(INT_MIN));
 	printf("%s\n", ft_itoa(INT_MAX));
 }
+*/

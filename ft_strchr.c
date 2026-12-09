@@ -24,7 +24,7 @@ char	*ft_strchr(const char *s, int c)
 		i++;
 	}
 	if (s[i] == (char) c)
-		return ((char*) &s[i]);
+		return ((char *) &s[i]);
 	return (NULL);
 }
 /*
@@ -32,7 +32,7 @@ char	*ft_strchr(const char *s, int c)
 #include <string.h>
 int main (void)
 {
-	char str[] = "fuck you";
+	char str[] = "what is this";
 	printf("%s\n", ft_strchr(str, '\0'));
 	printf("%s\n", strchr(str, '\0'));
 	// char *ptr = ft_strchr(str, 'y');
