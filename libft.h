@@ -14,7 +14,15 @@
 # define LIBFT_H
 
 # include <stdlib.h>
-//# include <stddef.h>
+typedef struct s_list
+{
+	void	*content;
+	struct
+}
+{
+	/* data */
+};
+
 int		ft_atoi(const char *nptr);
 void	*ft_bzero(void *s, size_t n);
 void	*ft_calloc(size_t nmemb, size_t size);
