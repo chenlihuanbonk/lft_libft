@@ -16,6 +16,8 @@ static size_t	int_len(long nbr)
 {
 	size_t	counter;
 
+	if (nbr == 0)
+		return (1);
 	counter = 0;
 	while (nbr > 0)
 	{

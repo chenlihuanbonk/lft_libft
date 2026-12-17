@@ -29,7 +29,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	tmp = malloc(j - i + 1);
 	if (!tmp)
 		return (NULL);
-	ft_memcpy(tmp, s1 + i, j - 1);
+	ft_memcpy(tmp, s1 + i, j - i);
 	tmp[j - i] = '\0';
 	return (tmp);
 }

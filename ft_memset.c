@@ -19,7 +19,7 @@ void	*ft_memset(void *s, int c, size_t n)
 	tmp_ptr = s;
 	while (n > 0)
 	{
-		*(tmp_ptr++) = (unsigned char)c;
+		*tmp_ptr++ = c;
 		n--;
 	}
 	return (s);
@@ -32,6 +32,6 @@ void	*ft_memset(void *s, int c, size_t n)
 int main (void)
 {
 	char str[] = "abcdefg";
-	printf("%s", (char *)ft_memset(str, 0, 2));
+	printf("%s", (char *)ft_memset(str, 'o', 2));
 }
 */

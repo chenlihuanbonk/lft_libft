@@ -68,10 +68,7 @@ char	**ft_split(char const *s, char c)
 		return (NULL);
 	arrays[words] = NULL;
 	if (allocate(s, c, arrays) == NULL)
-	{
-		arrays[words] = NULL;
 		return (NULL);
-	}
 	return (arrays);
 }
 /*

@@ -18,14 +18,11 @@ char	*ft_strrchr(const char *s, int c)
 	char			cc;
 
 	cc = (char) c;
-	i = 0;
-	while (s[i])
-		i++;
-	while (i >= 0)
+	i = ft_strlen(s) + 1;
+	while (i--)
 	{
 		if (s[i] == cc)
 			return ((char *) &s[i]);
-		i--;
 	}
 	if (!cc)
 		return ((char *)&s[i]);
