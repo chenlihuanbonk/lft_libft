@@ -18,8 +18,10 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	size_t	i;
 
 	i = 0;
+	if (!s || !f)
+		return (NULL);
 	ptr = malloc(ft_strlen(s)+1);
-	if (!s)
+	if (!ptr)
 		return (NULL);
 	while (s[i])
 	{

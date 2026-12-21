@@ -19,7 +19,7 @@ void	*ft_memset(void *s, int c, size_t n)
 	tmp_ptr = s;
 	while (n > 0)
 	{
-		*tmp_ptr++ = c;
+		*tmp_ptr++ = (unsigned char)c;
 		n--;
 	}
 	return (s);

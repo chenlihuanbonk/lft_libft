@@ -16,7 +16,7 @@ t_list	*ft_lstnew(void *content)
 {
 	t_list	*node;
 
-	node = (t_list *)malloc(sizeof(t_list));
+	node = malloc(sizeof(t_list));
 	if (!node)
 		return (NULL);
 	node->content = content;
@@ -32,8 +32,8 @@ int main (void)
 	node = ft_lstnew("hello");
 	if (!node)
 	return (1);
-	printf("%s\n", (char *)node->content);
-	printf("%s\n", (char *)node->next);
+	printf("%p\n", (char *)node->content);
+	printf("%p\n", (char *)node->next);
 	free(node);
 	return (0);
 }

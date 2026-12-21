@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-size_t	length(char const *s, char c)
+static size_t	length(char const *s, char c)
 {
 	size_t	i;
 	size_t	words;
@@ -28,7 +28,7 @@ size_t	length(char const *s, char c)
 	return (words);
 }
 
-void	*allocate(char const *s, char c, char **arr)
+static void	*allocate(char const *s, char c, char **arr)
 {
 	size_t	i;
 	size_t	j;
@@ -63,7 +63,7 @@ char	**ft_split(char const *s, char c)
 	size_t	words;
 
 	words = length(s, c);
-	arrays = (char **)malloc(sizeof (char *) * (words + 1));
+	arrays = malloc(sizeof (char *) * (words + 1));
 	if (arrays == NULL)
 		return (NULL);
 	arrays[words] = NULL;

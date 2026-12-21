@@ -14,9 +14,9 @@
 
 int	ft_atoi(const char *nptr)
 {
-	int	i;
-	int	sign;
-	int	result;
+	int		i;
+	int		sign;
+	long	result;
 
 	i = 0;
 	sign = 1;
@@ -37,9 +37,10 @@ int	ft_atoi(const char *nptr)
 	return (result * sign);
 }
 /*
+#include <stdio.h>
 int main (void)
 {
-	const char str[] = "92\n929292";
+	const char str[] = "INT_MIN";
 	printf("%d\n", atoi(str));
 	printf("%d", ft_atoi(str));
 }

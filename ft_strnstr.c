@@ -6,7 +6,7 @@
 /*   By: li-chen <li-chen@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 11:55:13 by li-chen           #+#    #+#             */
-/*   Updated: 2026/12/01 11:55:24 by li-chen          ###   ########.fr       */
+/*   Updated: 2026/12/17 15:25:47 by li-chen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,9 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	j = 0;
 	if (little[0] == 0)
 		return ((char *) big);
-	while (big[i] && i < len)
+	while (i < len && big[i])
 	{
-		while (big[i + j] == little[j] && big[i + j] && i + j < len)
+		while (i + j < len && big[i + j] && big[i + j] == little[j])
 		{
 			j++;
 			if (little[j] == 0)

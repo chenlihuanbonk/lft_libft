@@ -14,14 +14,14 @@
 
 void	*ft_memmove(void *dst, const void *src, size_t n)
 {
-	const char	*tmp_src;
-	char		*tmp_dst;
-	size_t		i;
+	const unsigned char	*tmp_src;
+	unsigned char		*tmp_dst;
+	size_t				i;
 
 	if (!dst && !src)
 		return (NULL);
-	tmp_src = (const char *) src;
-	tmp_dst = (char *) dst;
+	tmp_src = src;
+	tmp_dst = dst;
 	i = 0;
 	if (tmp_dst > tmp_src)
 	{

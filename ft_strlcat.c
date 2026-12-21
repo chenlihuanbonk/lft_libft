@@ -6,7 +6,7 @@
 /*   By: li-chen <li-chen@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 13:41:09 by li-chen           #+#    #+#             */
-/*   Updated: 2026/12/02 13:41:12 by li-chen          ###   ########.fr       */
+/*   Updated: 2026/12/17 15:24:22 by li-chen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,25 +14,16 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t	tmp_dst;
-	size_t	tmp_src;
-	size_t	i;
+	size_t	len;
 
-	i = 0;
-	tmp_dst = ft_strlen(dst);
-	tmp_src = ft_strlen(src);
-	if (tmp_dst >= size)
-		return (size + tmp_src);
-	while (src[i] && tmp_dst + i < size - 1)
-	{
-		dst[tmp_dst + i] = src[i];
-		i++;
-	}
-	dst[tmp_dst + i] = '\0';
-	return (tmp_dst + tmp_src);
+	len = 0;
+	while (len < size && dst[len])
+		len++;
+	if (len == size)
+		return (size + ft_strlen(src));
+	return (len + ft_strlcpy(dst + len, src, size - len));
 }
 /*
-#include <bsd/string.h>
 #include <string.h>
 #include <stdio.h>
 #include <string.h>
@@ -42,6 +33,6 @@ int main (void)
 	char str1[] = "1234567";
 	
 	printf("%zu", ft_strlcat(str, str1, 2));
-	//printf("%d", strlcat(str, str1, 9));
+	printf("%d", strlcat(str, str1, 9));
 }
 */
